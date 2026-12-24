@@ -69,4 +69,4 @@ As duas primeiras linhas, com o nome do mês e o saldo inicial, são opcionais. 
 
 ---
 
-Desenvolvido por [Maria Brito](https://mariabdev.netlify.app/)
+Desenvolvido por [Maria Brito](https://dudabrito.netlify.app/)

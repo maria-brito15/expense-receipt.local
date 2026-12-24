@@ -69,4 +69,4 @@ The first two lines, with the month name and opening balance, are optional. `ent
 
 ---
 
-Developed by [Maria Brito](https://mariabdev.netlify.app/)
+Developed by [Maria Brito](https://dudabrito.netlify.app/)
