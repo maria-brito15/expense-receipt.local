@@ -516,6 +516,9 @@ select {
   font-weight: 700;
   text-decoration: none;
 }
+.coffee-top {
+  margin-bottom: 28px;
+}
 .coffee-btn:hover {
   opacity: 0.85;
 }
@@ -712,6 +715,7 @@ button {
   .chips,
   .footer-actions,
   .coffee,
+  .coffee-top,
   .entry .actions,
   .theme-toggle {
     display: none !important;
