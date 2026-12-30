@@ -70,3 +70,5 @@ The first two lines, with the month name and opening balance, are optional. `ent
 ---
 
 Developed by [Maria Brito](https://dudabrito.netlify.app/)
+
+If this tool helped you, [buy me a coffee on Ko-fi](https://ko-fi.com/dudapbrt) ☕
