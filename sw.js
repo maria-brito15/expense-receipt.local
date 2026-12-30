@@ -1,4 +1,4 @@
-const CACHE_NAME = "recibo-cache-v2";
+const CACHE_NAME = "recibo-cache-v3";
 const ASSETS = [
   "./",
   "./index.html",
@@ -6,6 +6,7 @@ const ASSETS = [
   "./script.js",
   "./pwa/manifest.json",
   "./pwa/icon-192.png",
+  "./pwa/kofi.png",
   "./pwa/icon-512.png",
   "./pwa/icon-512-maskable.png",
 ];
