@@ -489,6 +489,41 @@ select {
   letter-spacing: 0.1em;
 }
 
+.coffee {
+  width: 100%;
+  max-width: 480px;
+  margin-top: 40px;
+  padding: 20px;
+  border: 1px dashed var(--ink-soft);
+  text-align: center;
+}
+.coffee h2 {
+  margin: 0;
+  font-size: 15px;
+}
+.coffee p {
+  margin: 8px 0 16px;
+  font-size: 12px;
+  color: var(--ink);
+}
+.coffee-btn {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.coffee-btn:hover {
+  opacity: 0.85;
+}
+.coffee-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
 /* ---------- responsive ---------- */
 @media (max-width: 600px) {
   body {
@@ -676,6 +711,7 @@ button {
   .controls,
   .chips,
   .footer-actions,
+  .coffee,
   .entry .actions,
   .theme-toggle {
     display: none !important;
